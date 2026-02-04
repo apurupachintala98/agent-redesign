@@ -1,0 +1,29 @@
+@keyframes bounce-sync {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-30px) rotate(90deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(180deg);
+  }
+  75% {
+    transform: translateY(-30px) rotate(270deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(360deg);
+  }
+}
+
+.animate-bounce-slow-1 {
+  animation: bounce-sync 3s ease-in-out infinite;
+}
+
+.animate-bounce-slow-2 {
+  animation: bounce-sync 3s ease-in-out infinite;
+}
+
+.animate-bounce-slow-3 {
+  animation: bounce-sync 3s ease-in-out infinite;
+}
